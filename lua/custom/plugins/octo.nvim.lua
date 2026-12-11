@@ -7,6 +7,8 @@ require('octo').setup {
   picker = 'telescope',
   -- A bare `:Octo` opens a picker of all commands.
   enable_builtin = true,
+  -- Open local files on the right side of review diffs, so LSP works. The checkout must match the PR head.
+  use_local_fs = true,
 }
 
 vim.keymap.set('n', '<leader>oi', '<cmd>Octo issue list<CR>', { desc = 'Octo: List GitHub [I]ssues' })
