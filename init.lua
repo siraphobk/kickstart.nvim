@@ -655,6 +655,7 @@ do
       { '<leader>r', group = 'Find/[R]eplace (grug-far)', mode = { 'n', 'x' } },
       { '<leader>T', group = '[T]ab', mode = { 'n' } },
       { '<leader>H', group = '[H]arpoon', mode = { 'n' } },
+      { '<leader>o', group = '[O]cto (GitHub)', mode = { 'n' } },
     },
   }
 
